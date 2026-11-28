@@ -2,7 +2,7 @@
 class Futureblitz < Formula
   desc "A compiled, general-purpose language with BASIC's readability and native speed."
   homepage "https://futureblitz.dev"
-  version "1.4.0"
+  version "1.5.0"
   license "Apache-2.0"
 
   on_macos do
@@ -10,23 +10,23 @@ class Futureblitz < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/hlpdev/FutureBlitz/releases/download/v1.4.0/futureblitz-1.4.0-macos-arm64.tar.gz"
-      sha256 "d8fd59f6d2e2ce26da060c7191c1dfab824c2d8b63c61732183c007602519694"
+      url "https://github.com/hlpdev/FutureBlitz/releases/download/v1.5.0/futureblitz-1.5.0-macos-arm64.tar.gz"
+      sha256 "d895708ba2b16ac6792a8999495c182345f20453c82891119b632397c50a09f6"
     end
     on_intel do
-      url "https://github.com/hlpdev/FutureBlitz/releases/download/v1.4.0/futureblitz-1.4.0-macos-x64.tar.gz"
-      sha256 "14b20e6d92793c492419da9ebead47208a442df528dad57b55935b92d8eef32c"
+      url "https://github.com/hlpdev/FutureBlitz/releases/download/v1.5.0/futureblitz-1.5.0-macos-x64.tar.gz"
+      sha256 "b6aa0c97f0960434bf64b3ff5c1a9cabd3d2f4414e87b45dac7c2cbfeb65f644"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hlpdev/FutureBlitz/releases/download/v1.4.0/futureblitz-1.4.0-linux-arm64.tar.gz"
-      sha256 "f91cf862d9f9f9136a71a2374a17c419195818f8bfc18e738eb13036c861ccff"
+      url "https://github.com/hlpdev/FutureBlitz/releases/download/v1.5.0/futureblitz-1.5.0-linux-arm64.tar.gz"
+      sha256 "6ed3d69431f98e19c76f73a7cdc2f2f0acfabd0eb5084964b456b7654637e2cc"
     end
     on_intel do
-      url "https://github.com/hlpdev/FutureBlitz/releases/download/v1.4.0/futureblitz-1.4.0-linux-x64.tar.gz"
-      sha256 "863d852aff14ad48a903214f4fd8687639caa56bfdf9618c361b19aac4c6ab44"
+      url "https://github.com/hlpdev/FutureBlitz/releases/download/v1.5.0/futureblitz-1.5.0-linux-x64.tar.gz"
+      sha256 "211023431d88e11e14b7e964a1e4071676861dce5ac1a4c89496e7f22f814a4a"
     end
   end
 
